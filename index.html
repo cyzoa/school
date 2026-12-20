@@ -271,24 +271,27 @@ document.getElementById('saveReflection').addEventListener('click',()=>{
  note.style.display='block';setTimeout(()=>note.style.display='none',3200);
  emailPanel.classList.add('show');
 });
-// MailerLite 연결 지점: 계정·폼 정보가 확정되면 아래 action에
-// MailerLite 폼 제출 URL을 넣는 것만으로 연결된다. 비어 있는 동안은
+// MailerLite 연결 지점 (계정 2878633, 폼 207349019294304145,
+// data-form="06jlau", 그룹 LifeX Discovery Card, double opt-in).
+// 발신 도메인 인증 전에는 폼 Enable이 불가능하므로 enabled를 꺼 둔다.
+// 인증·Enable 완료 후 enabled만 true로 바꾸면 연결된다. 꺼진 동안은
 // 가짜 제출을 하지 않고 준비 중이라고 정직하게 안내한다.
-const MAILERLITE_FORM={action:'',emailField:'fields[email]'};
+const MAILERLITE_FORM={enabled:false,action:'https://assets.mailerlite.com/jsonp/2878633/forms/207349019294304145/subscribe',emailField:'fields[email]',dataForm:'06jlau'};
+if(!MAILERLITE_FORM.enabled){document.getElementById('discoveryEmailStatus').textContent='메일 신청은 아직 준비 중입니다. 열리면 이 자리에서 바로 신청할 수 있어요.';}
 document.getElementById('discoveryEmailForm').addEventListener('submit',async e=>{
  e.preventDefault();
  const emailInput=document.getElementById('discoveryEmail');
  const consent=document.getElementById('discoveryEmailConsent');
  const status=document.getElementById('discoveryEmailStatus');
  const email=emailInput.value.trim().toLowerCase();
- window.staronAnalytics?.track('discovery_email_attempt',{source:'school_discovery_email',configured:Boolean(MAILERLITE_FORM.action)});
+ window.staronAnalytics?.track('discovery_email_attempt',{source:'school_discovery_email',configured:Boolean(MAILERLITE_FORM.enabled&&MAILERLITE_FORM.action)});
  if(!email||!emailInput.checkValidity()){status.textContent='올바른 이메일 주소를 입력해 주세요.';return;}
  if(!consent.checked){status.textContent='이메일 수집 동의가 필요합니다.';return;}
- if(!MAILERLITE_FORM.action){status.textContent='메일 신청은 아직 준비 중입니다. 열리면 이 자리에서 바로 신청할 수 있어요.';return;}
+ if(!MAILERLITE_FORM.enabled||!MAILERLITE_FORM.action){status.textContent='메일 신청은 아직 준비 중입니다. 열리면 이 자리에서 바로 신청할 수 있어요.';return;}
  const submitBtn=document.getElementById('discoveryEmailSubmit');
  submitBtn.disabled=true;submitBtn.textContent='신청 중…';status.textContent='';
  try{
-  const body=new FormData();body.append(MAILERLITE_FORM.emailField,email);body.append('ml-submit','1');
+  const body=new FormData();body.append(MAILERLITE_FORM.emailField,email);body.append('ml-submit','1');body.append('anticsrf','true');
   await fetch(MAILERLITE_FORM.action,{method:'POST',mode:'no-cors',body});
   status.textContent='신청을 보냈어요. 확인 메일이 도착하면 구독이 완료됩니다.';
   window.staronAnalytics?.track('generate_lead',{source:'school_discovery_email'});
