@@ -38,6 +38,18 @@ nav{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-f
 section{padding:88px 0}.soft{background:var(--paper)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:27px;border:1px solid var(--line);border-radius:25px;background:#fff}.card p,.card li{color:var(--muted)}.tag{display:inline-flex;padding:7px 11px;border-radius:999px;background:#fff0ed;color:var(--red);font-size:12px;font-weight:900}.cycle{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:34px}.step{padding:20px 14px;border:1px solid var(--line);border-radius:20px;background:#fff}.step b{display:block;color:var(--red);font-size:11px}.step p{margin:8px 0 0;color:var(--muted);font-size:14px}.format-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}.format-card{padding:28px;border:1px solid var(--line);border-radius:26px;background:#fff}.format-card h3{margin:12px 0 8px}.format-card p{color:var(--muted)}.format-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.pill{display:inline-flex;padding:6px 10px;border-radius:999px;background:#fff0ed;color:var(--red);font-size:12px;font-weight:900}.format-cta{margin-top:32px;padding:28px;border-radius:26px;background:linear-gradient(145deg,#4c1720,#a52d34);color:#fff;display:flex;justify-content:space-between;gap:22px;align-items:center}.format-cta p{margin:4px 0 0;color:rgba(255,255,255,.76)}
 .discovery{background:linear-gradient(145deg,#0c0a16,#241a39);color:#fff}.discovery p{color:rgba(255,255,255,.72)}.card-scene{perspective:1200px;display:grid;place-items:center}.discovery-card{position:relative;width:min(100%,390px);aspect-ratio:2/3;cursor:pointer;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.2,.7,.2,1)}.discovery-card.open{transform:rotateY(180deg)}.card-face{position:absolute;inset:0;backface-visibility:hidden;border-radius:30px;overflow:hidden;border:1px solid rgba(255,217,145,.55);box-shadow:0 34px 70px rgba(0,0,0,.38)}.card-front{background:#09080b}.card-front img{width:100%;height:100%;object-fit:cover;display:block}.card-back{transform:rotateY(180deg);padding:48px 38px;display:flex;flex-direction:column;justify-content:center;text-align:center;background:radial-gradient(circle at 50% 28%,rgba(128,92,187,.28),transparent 30%),linear-gradient(160deg,#15102c,#09070e)}.card-back h3{font-family:Georgia,serif;font-size:40px;letter-spacing:.12em;color:#fff0d2;margin:15px 0}.card-back blockquote{font-size:20px;line-height:1.65;margin:8px 0 24px;color:#fff}.card-hint{text-align:center;margin-top:16px;color:rgba(255,255,255,.62);font-size:13px}.question-panel{padding:30px;border:1px solid rgba(255,255,255,.12);border-radius:28px;background:rgba(255,255,255,.05)}textarea{width:100%;min-height:132px;border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:16px;background:rgba(0,0,0,.2);color:#fff;font:inherit;resize:vertical}textarea::placeholder{color:rgba(255,255,255,.4)}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.saved-note{display:none;margin-top:14px;color:var(--gold2);font-weight:800}.notice{margin-top:22px;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.07);font-size:13px;color:rgba(255,255,255,.65)}
 .teacher{background:linear-gradient(145deg,#111126,#3a2856);color:#fff}.teacher p{color:rgba(255,255,255,.76)}.mentor-photo{width:min(100%,420px);aspect-ratio:1;border-radius:34px;object-fit:cover;object-position:center;display:block;box-shadow:0 28px 70px rgba(0,0,0,.24)}.contact{padding:42px;border-radius:30px;background:linear-gradient(145deg,#6b1a20,#bc3539);color:#fff;display:flex;justify-content:space-between;align-items:center;gap:28px}.contact p{color:rgba(255,255,255,.75)}
+.email-panel{display:none;margin-top:18px;padding:20px;border:1px solid rgba(255,217,145,.35);border-radius:20px;background:rgba(255,217,145,.06)}
+.email-panel.show{display:block}
+.email-panel strong{display:block;color:#fff0d2;margin-bottom:6px}
+.email-panel p{margin:0 0 12px;font-size:14px}
+.email-row{display:flex;gap:10px;flex-wrap:wrap}
+.email-row input[type=email]{flex:1;min-width:min(100%,240px);min-height:48px;border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:0 18px;font:inherit;color:#fff;background:rgba(0,0,0,.25)}
+.email-row input[type=email]::placeholder{color:rgba(255,255,255,.4)}
+.email-consent{display:flex;gap:8px;align-items:flex-start;margin-top:12px;font-size:13px;color:rgba(255,255,255,.7)}
+.email-consent input{margin-top:3px}
+.email-status{margin-top:10px;font-size:13px;color:var(--gold2)}
+.card-date{margin-top:14px;font-size:13px;color:rgba(255,255,255,.55)}
+@media(max-width:560px){.email-row .button{width:100%}}
 .newsletter{padding:62px 0;background:#fff8f6;border-top:1px solid var(--line)}.newsletter-box{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;padding:34px 38px;border:1px solid var(--line);border-radius:28px;background:#fff}.newsletter-box h2{font-size:clamp(28px,3.6vw,42px);margin:8px 0 4px}.newsletter-box p{margin:0;color:var(--muted)}.newsletter-form{display:flex;gap:10px;align-items:center;min-width:min(100%,460px)}.newsletter-form input{min-height:48px;min-width:260px;flex:1;border:1px solid var(--line);border-radius:999px;padding:0 18px;font:inherit;color:var(--ink);background:#fff}.newsletter-status{margin-top:9px;font-size:13px;color:var(--muted)}.newsletter-status.success{color:#26734a}.newsletter-status.error{color:var(--red)}.newsletter-privacy{margin-top:8px!important;font-size:12px;color:#98898d!important}footer{padding:40px 0;background:#301014;color:rgba(255,255,255,.72)}
 @media(max-width:980px){.cycle{grid-template-columns:repeat(4,1fr)}.grid{grid-template-columns:1fr 1fr}.format-grid{grid-template-columns:1fr 1fr}.newsletter-box{grid-template-columns:1fr}}@media(max-width:820px){.links a:not(.button){display:none}.hero-grid,.teacher-grid,.discovery-grid,.schole-grid,.payment-grid{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.format-grid{grid-template-columns:1fr}.contact,.format-cta{display:block}.aura-stage{min-height:520px}.format-cta .button{margin-top:14px}}@media(max-width:560px){.container{width:min(100% - 28px,1160px)}.hero,section{padding:68px 0}.cycle{grid-template-columns:1fr}.motif-row{grid-template-columns:1fr 1fr}.aura-stage{min-height:490px}.discovery-card{width:min(88vw,360px)}.newsletter{padding:46px 0}.newsletter-box{padding:26px 22px}.newsletter-form{display:grid;grid-template-columns:1fr}.newsletter-form input{min-width:0;width:100%}.newsletter-form .button{width:100%}.apply-mini{grid-template-columns:1fr}.apply-mini .full{grid-column:auto}}
 
@@ -114,7 +126,7 @@ section{padding:88px 0}.soft{background:var(--paper)}.grid{display:grid;grid-tem
 </section>
 <section id="schole" class="schole"><div class="container"><div class="schole-grid"><div><div class="eyebrow">Philosophical Root</div><div class="schole-word">SCHOLĒ</div><p class="schole-origin">The word “school” traces back to the ancient Greek <em>scholē</em>, meaning leisure or free time.</p></div><div><h2>답이 넘쳐나는 시대,<br>배움은 다시 질문에서 시작합니다.</h2><p class="lead">LifeX는 그 오래된 의미에서 AI 시대의 새로운 배움의 가능성을 발견합니다. 답을 외우는 시간이 아니라 질문하고, 사색하고, 발견하는 시간.</p><div class="schole-interpretation"><strong>LifeX School echoes the ancient spirit of Scholē for the AI age.</strong><span>과거의 학교를 복원하려는 것이 아닙니다. 오래된 질문의 정신을 가져와, AI와 함께 생각하되 인간이 자신의 판단과 방향을 지키는 새로운 배움의 형태로 다시 공명시킵니다.</span></div></div></div><div class="motif" aria-label="LifeX School philosophical motif"><div class="eyebrow">LifeX Motif</div><div class="motif-row"><div class="motif-item"><b>問</b><span>묻다 · Question</span><small>아직 묻지 않은 것을 묻습니다.</small></div><div class="motif-item"><b>見</b><span>보다 · See</span><small>다른 관점에서 다시 봅니다.</small></div><div class="motif-item"><b>發</b><span>발견하다 · Discover</span><small>숨겨진 가능성과 방향을 발견합니다.</small></div><div class="motif-item"><b>行</b><span>행하다 · Act</span><small>발견을 현실의 선택과 행동으로 잇습니다.</small></div></div><p class="motif-note">問 · 見 · 發 · 行은 전통 사자성어나 역사적 교육 체계를 인용한 것이 아니라, LifeX School의 배움관을 표현하기 위해 만든 철학적 모티프입니다.</p></div></div></section>
 <section id="foundation"><div class="container"><div class="eyebrow">LifeX Learning Cycle</div><h2>관계에서 시작해<br>성찰과 다음 질문으로 돌아옵니다.</h2><div class="cycle"><div class="step"><b>01</b><h3>관계</h3><p>인간, AI와 타인의 관점을 존중합니다.</p></div><div class="step"><b>02</b><h3>질문</h3><p>내가 정말 알고 싶은 것을 찾습니다.</p></div><div class="step"><b>03</b><h3>발견</h3><p>대화 속에서 새로운 관점을 만납니다.</p></div><div class="step"><b>04</b><h3>방향</h3><p>발견을 나의 가치와 현실에 연결합니다.</p></div><div class="step"><b>05</b><h3>창작</h3><p>아이디어를 표현 가능한 결과로 만듭니다.</p></div><div class="step"><b>06</b><h3>실행</h3><p>작은 프로젝트로 현실에서 시험합니다.</p></div><div class="step"><b>07</b><h3>성찰</h3><p>배움을 다음 질문과 성장으로 돌려보냅니다.</p></div></div></div></section>
-<section id="discovery" class="discovery"><div class="container discovery-grid"><div><div class="eyebrow" style="color:var(--gold2)">Today's Discovery Card</div><h2>당신이 아직<br>말하지 못한 질문은<br>무엇인가요?</h2><p class="lead">카드를 누르면 오늘의 질문이 나타납니다. 정답을 맞히는 시간이 아니라, 지금의 나를 다른 각도에서 바라보는 짧은 성찰입니다.</p><div class="question-panel"><label for="reflection"><strong>나의 첫 생각 기록하기</strong></label><textarea id="reflection" placeholder="떠오르는 생각을 자유롭게 적어보세요. 이 기록은 현재 기기에만 저장됩니다."></textarea><div class="actions"><button class="button" id="saveReflection" type="button">질문 기록하기</button><a class="button alt" href="#programs">프로그램에서 더 탐색하기</a></div><div class="saved-note" id="savedNote">✦ 이 기기에 기록했어요.</div><div class="notice"><strong>안내:</strong> Discovery Card는 미래를 예언하거나 사람을 진단하지 않습니다. 지금의 질문을 다른 관점에서 바라보기 위한 자기성찰 도구입니다.</div></div></div><div class="card-scene"><div class="discovery-card" id="discoveryCard" role="button" tabindex="0" aria-label="Discovery Card 열기"><div class="card-face card-front"><img src="/assets/discovery-direction.png?v=20260804" alt="Discovery Card Direction"></div><div class="card-face card-back"><small>DISCOVERY CARD</small><h3>DIRECTION</h3><blockquote>지금 당신이 원하는 것은 목적지일까요,<br>아니면 다음 한 걸음을 결정할 방향일까요?</blockquote><p>바로 답하지 않아도 괜찮아요. 먼저 떠오르는 단어 하나를 기록해 보세요.</p></div></div><div class="card-hint">카드를 눌러 뒤집기</div></div></div></section>
+<section id="discovery" class="discovery"><div class="container discovery-grid"><div><div class="eyebrow" style="color:var(--gold2)">Today's Discovery Card</div><h2>당신이 아직<br>말하지 못한 질문은<br>무엇인가요?</h2><p class="lead">카드를 누르면 오늘의 질문이 나타납니다. 정답을 맞히는 시간이 아니라, 지금의 나를 다른 각도에서 바라보는 짧은 성찰입니다.</p><div class="question-panel"><label for="reflection"><strong>나의 첫 생각 기록하기</strong></label><textarea id="reflection" placeholder="떠오르는 생각을 자유롭게 적어보세요. 이 기록은 현재 기기에만 저장됩니다."></textarea><div class="actions"><button class="button" id="saveReflection" type="button">질문 기록하기</button><a class="button alt" href="#programs">프로그램에서 더 탐색하기</a></div><div class="saved-note" id="savedNote">✦ 이 기기에 기록했어요.</div><div class="email-panel" id="discoveryEmailPanel"><strong>내일 질문을 메일로 받아보기</strong><p>Discovery Card 질문은 매일 바뀝니다. 이메일로 받아보면 기록이 끊기지 않아요. 기록은 이 기기에만 저장되고, 기기를 바꾸면 사라집니다.</p><form id="discoveryEmailForm" novalidate><div class="email-row"><input id="discoveryEmail" type="email" autocomplete="email" placeholder="이메일 주소" aria-label="이메일 주소" maxlength="255"><button class="button" id="discoveryEmailSubmit" type="submit">내일 질문 받기</button></div><label class="email-consent"><input id="discoveryEmailConsent" type="checkbox"><span>이메일 수집에 동의합니다. 주소는 질문·소식 발송에만 쓰고, 메일 하단 링크로 언제든 구독을 취소할 수 있습니다. <a href="/privacy" style="color:var(--gold2)">개인정보처리방침</a></span></label><div class="email-status" id="discoveryEmailStatus" aria-live="polite"></div></form></div><div class="notice"><strong>안내:</strong> Discovery Card는 미래를 예언하거나 사람을 진단하지 않습니다. 지금의 질문을 다른 관점에서 바라보기 위한 자기성찰 도구입니다.</div></div></div><div class="card-scene"><div class="discovery-card" id="discoveryCard" role="button" tabindex="0" aria-label="Discovery Card 열기"><div class="card-face card-front"><img src="/assets/discovery-direction.png?v=20260804" alt="Discovery Card Direction"></div><div class="card-face card-back"><small id="cardTheme">DISCOVERY CARD</small><h3 id="cardTitle">DIRECTION</h3><blockquote id="cardQuestion">지금 당신이 원하는 것은 목적지일까요, 아니면 다음 한 걸음을 결정할 방향일까요?</blockquote><p id="cardGuide">바로 답하지 않아도 괜찮아요. 먼저 떠오르는 단어 하나를 기록해 보세요.</p><div class="card-date" id="cardDate"></div></div></div><div class="card-hint">카드를 눌러 뒤집기</div></div></div></section>
 
 <section id="formats" class="soft"><div class="container"><div class="eyebrow">Ways to Learn</div><h2>온라인에서도, 현장에서도.<br>질문이 필요한 곳이라면 시작할 수 있습니다.</h2><p class="lead">LifeX School은 하나의 고정된 강의실보다 목적과 대상에 맞는 학습 경험을 설계합니다. 개인 공개 클래스부터 기업·학교·기관의 현장 워크숍까지 같은 철학을 서로 다른 방식으로 전달합니다.</p>
 <div class="format-grid">
@@ -169,7 +181,7 @@ section{padding:88px 0}.soft{background:var(--paper)}.grid{display:grid;grid-tem
 <article class="card"><h3>결제는 어떻게 하나요?</h3><p>가격이 확정된 프로그램은 각 프로그램 카드의 결제 버튼으로 Polar 결제 페이지에서 카드 결제할 수 있습니다. 원화 상품은 해외 결제 시 USD 가격으로 표시됩니다. 기업·기관 워크숍처럼 범위 가격인 경우와 계좌이체를 원하시는 경우는 신청 접수 후 확정 금액과 결제 방법을 이메일로 안내합니다. 결제 후에는 희망 일정을 이메일로 보내주세요.</p></article>
 <article class="card"><h3>환불이 되나요?</h3><p>수업 시작 전 취소와 시작 후 환불 기준은 <a href="/refunds">환불 정책</a>에 정리돼 있습니다. 일정 변경이 필요하면 먼저 이메일로 알려주세요.</p></article>
 <article class="card"><h3>기업 세금계산서가 가능한가요?</h3><p>필요한 증빙 종류를 신청 메일에 적어 주세요. 발행 가능 여부와 절차는 확인 후 안내합니다. 이 페이지에서 발행을 단정해 약속하지는 않습니다.</p></article>
-<article class="card"><h3>Discovery Card 기록은 어디에 저장되나요?</h3><p>지금은 사용 중인 기기에만 저장되고 서버로 전송되지 않습니다. 진단이나 예언이 아닌 자기성찰 도구입니다.</p></article>
+<article class="card"><h3>Discovery Card 기록은 어디에 저장되나요?</h3><p>날짜별로 사용 중인 기기에만 저장되고 서버로 전송되지 않습니다. 기기를 바꾸거나 브라우저 기록을 지우면 사라집니다. 질문은 매일 바뀌며, 진단이나 예언이 아닌 자기성찰 도구입니다.</p></article>
 </div></div></section>
 <section id="ecosystem"><div class="container"><div class="eyebrow">STARON Ecosystem</div><h2>배움에서 판단으로 이어집니다.</h2><p class="lead">LifeX School에서 질문을 발견했다면, STAY AURA WISE에서 기억과 함께 판단을 이어가고, X CARD에서 여러 시선으로 자신을 다시 볼 수 있습니다.</p><div class="actions"><a class="button" href="https://stay.staron.life">STAY AURA WISE</a><a class="button alt" href="https://x.staron.life">X CARD</a><a class="button alt" href="https://staron.life">STARON</a></div></div></section>
 <section id="apply"><div class="container"><div class="contact"><div><div class="eyebrow" style="color:#ffd18a">Apply</div><h2>당신의 질문에서 시작하세요.</h2><p>일정, 대상, 장소와 신청 절차는 상담 후 안내합니다.</p></div><a class="button" href="mailto:lifex@staron.life?subject=LifeX%20School%20문의">lifex@staron.life</a></div></div></section>
@@ -177,14 +189,113 @@ section{padding:88px 0}.soft{background:var(--paper)}.grid{display:grid;grid-tem
 </main>
 <footer><div class="container">LifeX School · A LifeX Project by STARON · © 2026<br><a href="/privacy">개인정보처리방침</a> · <a href="/terms">이용약관</a> · <a href="/refunds">환불 정책</a> · <a href="#faq">FAQ</a> · 문의 <a href="mailto:lifex@staron.life">lifex@staron.life</a></div></footer>
 <script>
+// Discovery Card: 28문항(問見發行 4주 테마 × 7일) 날짜 순환.
+// 문항은 Alex 검수 전 초안이다.
+const DISCOVERY_QUESTIONS=[
+ // 1주 問 · 내 질문 찾기
+ {theme:'問 · WEEK 1',title:'DIRECTION',q:'지금 당신이 원하는 것은 목적지일까요, 아니면 다음 한 걸음을 결정할 방향일까요?',guide:'바로 답하지 않아도 괜찮아요. 먼저 떠오르는 단어 하나를 기록해 보세요.'},
+ {theme:'問 · WEEK 1',title:'UNASKED',q:'요즘 마음에 걸리지만 아직 입 밖에 내지 못한 질문은 무엇인가요?',guide:'답이 아니라 질문 자체를 적어보는 것으로 충분합니다.'},
+ {theme:'問 · WEEK 1',title:'DESIRE',q:'결과를 걱정하지 않아도 된다면, 먼저 해보고 싶은 일은 무엇인가요?',guide:'현실적인지는 나중에 따져도 돼요. 먼저 떠오르는 것을 적어보세요.'},
+ {theme:'問 · WEEK 1',title:'TIME',q:'지금 내 시간은, 내가 중요하다고 말하는 것에 쓰이고 있나요?',guide:'어제 하루를 떠올려보세요. 판단이 아니라 관찰입니다.'},
+ {theme:'問 · WEEK 1',title:'FEAR',q:'피하고 있는 선택이 있다면, 그 선택 뒤에 있는 두려움은 무엇인가요?',guide:'두려움을 없애려 하지 말고, 이름만 붙여보세요.'},
+ {theme:'問 · WEEK 1',title:'VALUE',q:'최근 마음이 움직였던 순간은 언제였나요? 그 순간 무엇이 소중했나요?',guide:'작은 순간이어도 괜찮아요. 소중했던 것을 한 단어로 남겨보세요.'},
+ {theme:'問 · WEEK 1',title:'ENOUGH',q:'지금 가진 것 중, 이미 충분한 것은 무엇인가요?',guide:'부족한 것 목록은 잠시 접어두고, 충분한 것 하나를 적어보세요.'},
+ // 2주 見 · 다르게 보기
+ {theme:'見 · WEEK 2',title:'EYES',q:'나를 오래 봐온 사람이라면, 지금의 나에게 뭐라고 말할까요?',guide:'그 사람의 목소리로 한 문장만 적어보세요.'},
+ {theme:'見 · WEEK 2',title:'OPPOSITE',q:'지금 믿고 있는 것과 반대인 설명도 가능할까요? 그 설명은 무엇인가요?',guide:'동의하지 않아도 돼요. 다른 설명이 존재한다는 것만 확인해보세요.'},
+ {theme:'見 · WEEK 2',title:'CHILD',q:'어린 시절의 나라면, 지금의 고민을 어떻게 볼까요?',guide:'그때의 내가 궁금해했을 것을 적어보세요.'},
+ {theme:'見 · WEEK 2',title:'STRANGER',q:'처음 만난 사람에게 내 상황을 설명한다면, 무엇을 빼고 말하게 될까요?',guide:'빼는 부분에 단서가 있을 수 있어요. 그 부분을 적어보세요.'},
+ {theme:'見 · WEEK 2',title:'BODY',q:'머리가 아니라 몸은 지금 무엇을 말하고 있나요?',guide:'피곤함, 긴장, 가벼움 — 몸의 신호를 있는 그대로 적어보세요.'},
+ {theme:'見 · WEEK 2',title:'MONEY',q:'돈이 결정 기준에서 빠진다면, 선택은 어떻게 달라질까요?',guide:'실제로 빼는 게 아니에요. 기준이 바뀔 때 보이는 것을 확인해보세요.'},
+ {theme:'見 · WEEK 2',title:'RELATION',q:'요즘 내 판단에 가장 큰 영향을 주는 사람은 누구인가요? 그 영향은 어떤 방향인가요?',guide:'좋고 나쁨이 아니라 방향을 적어보세요.'},
+ // 3주 發 · 방향 정하기
+ {theme:'發 · WEEK 3',title:'SEED',q:'이미 시작됐지만 아직 작아서 무시하고 있는 변화는 무엇인가요?',guide:'작은 변화 하나를 골라, 언제부터였는지 적어보세요.'},
+ {theme:'發 · WEEK 3',title:'PATTERN',q:'반복해서 나타나는 선택의 패턴이 있다면 무엇인가요?',guide:'사람을 규정하는 게 아니라, 패턴을 관찰하는 것입니다.'},
+ {theme:'發 · WEEK 3',title:'RESOURCE',q:'이미 가지고 있지만 쓰지 않고 있는 자원은 무엇인가요?',guide:'경험, 관계, 시간, 도구 — 하나만 골라 적어보세요.'},
+ {theme:'發 · WEEK 3',title:'DOOR',q:'닫힌 문만 보고 있지는 않나요? 옆에 열린 문이 있다면 무엇인가요?',guide:'열린 문이 작아 보여도 괜찮아요. 있는 그대로 적어보세요.'},
+ {theme:'發 · WEEK 3',title:'COST',q:'지금 방향을 유지하는 데 드는 비용은 무엇인가요? 바꾸는 비용은요?',guide:'돈만이 아니라 시간과 마음의 비용도 함께 적어보세요.'},
+ {theme:'發 · WEEK 3',title:'SIGNAL',q:'최근 반복해서 눈에 들어오는 신호가 있나요?',guide:'우연일 수도, 아닐 수도 있어요. 단정하지 말고 적어만 보세요.'},
+ {theme:'發 · WEEK 3',title:'POSSIBILITY',q:'현재 형편이 가능성을 정의하지 않는다면, 나는 무엇을 시도할 수 있을까요?',guide:'시도의 크기보다 방향을 적어보세요.'},
+ // 4주 行 · 작게 실행하고 성찰
+ {theme:'行 · WEEK 4',title:'STEP',q:'오늘 할 수 있는 가장 작은 한 걸음은 무엇인가요?',guide:'10분 안에 끝나는 크기로 줄여보세요.'},
+ {theme:'行 · WEEK 4',title:'SAY',q:'미뤄온 말 한마디가 있다면, 누구에게 어떤 말을 전하고 싶나요?',guide:'보내지 않아도 돼요. 먼저 문장으로 적어보세요.'},
+ {theme:'行 · WEEK 4',title:'REMOVE',q:'내일을 가볍게 만들기 위해, 오늘 내려놓을 수 있는 것은 무엇인가요?',guide:'더하는 것보다 빼는 것이 쉬울 때가 있어요.'},
+ {theme:'行 · WEEK 4',title:'TEST',q:'확신이 없어도 작게 시험해볼 수 있는 일은 무엇인가요?',guide:'시험은 실패해도 정보가 남습니다. 시험의 크기를 적어보세요.'},
+ {theme:'行 · WEEK 4',title:'ASK',q:'도움을 청한다면, 누구에게 무엇을 부탁할 수 있을까요?',guide:'부탁의 문장을 그대로 적어보세요. 보낼지는 그다음 결정입니다.'},
+ {theme:'行 · WEEK 4',title:'REST',q:'쉬는 것도 행동이라면, 오늘 나에게 필요한 쉼은 어떤 모습인가요?',guide:'쉼을 미루는 이유도 함께 적어보세요.'},
+ {theme:'行 · WEEK 4',title:'NEXT',q:'4주 뒤의 나에게 남기고 싶은 질문 하나는 무엇인가요?',guide:'답이 아니라 질문을 남기는 것입니다. 그 질문이 다음 시작이 됩니다.'}
+];
+// 날짜 기준: 사용자 로컬 날짜. 질문은 사용자의 하루 리듬에 맞춰
+// 로컬 자정에 바뀌는 것이 자연스럽고, 서버 없이 결정적으로 정해진다.
+function localDateKey(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
+function questionIndexForDate(d){
+ const days=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000);
+ return ((days%DISCOVERY_QUESTIONS.length)+DISCOVERY_QUESTIONS.length)%DISCOVERY_QUESTIONS.length;
+}
+const today=new Date();
+const todayKey=localDateKey(today);
+const todayIndex=questionIndexForDate(today);
+const todayQuestion=DISCOVERY_QUESTIONS[todayIndex];
+document.getElementById('cardTheme').textContent='DISCOVERY CARD · '+todayQuestion.theme;
+document.getElementById('cardTitle').textContent=todayQuestion.title;
+document.getElementById('cardQuestion').textContent=todayQuestion.q;
+document.getElementById('cardGuide').textContent=todayQuestion.guide;
+document.getElementById('cardDate').textContent=todayKey+' · 오늘의 질문 '+(todayIndex+1)+' / '+DISCOVERY_QUESTIONS.length;
 const card=document.getElementById('discoveryCard');
-function toggleCard(){const opening=!card.classList.contains('open');card.classList.toggle('open');if(opening)window.staronAnalytics?.track('select_content',{content_type:'discovery_card',item_name:'direction',source:'school'});}
+function toggleCard(){const opening=!card.classList.contains('open');card.classList.toggle('open');if(opening)window.staronAnalytics?.track('select_content',{content_type:'discovery_card',item_name:todayQuestion.title.toLowerCase(),question_index:todayIndex+1,source:'school'});}
 card.addEventListener('click',toggleCard);
 card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggleCard()}});
 const reflection=document.getElementById('reflection');
-const saved=localStorage.getItem('lifexDiscoveryReflection');
-if(saved) reflection.value=saved;
-document.getElementById('saveReflection').addEventListener('click',()=>{window.staronAnalytics?.track('tutorial_complete',{source:'school_discovery'});localStorage.setItem('lifexDiscoveryReflection',reflection.value.trim());const note=document.getElementById('savedNote');note.style.display='block';setTimeout(()=>note.style.display='none',2600)});
+const reflectionKey='lifexDiscoveryReflection:'+todayKey;
+const emailPanel=document.getElementById('discoveryEmailPanel');
+const savedToday=localStorage.getItem(reflectionKey);
+if(savedToday){reflection.value=savedToday;emailPanel.classList.add('show');}
+else{
+ // 날짜 구분 이전의 단일 기록이 있으면 불러와 오늘 기록으로 이어간다.
+ const legacy=localStorage.getItem('lifexDiscoveryReflection');
+ if(legacy)reflection.value=legacy;
+}
+function countReflectionDays(){
+ let n=0;
+ for(let k=0;k<localStorage.length;k++){const key=localStorage.key(k);if(key&&key.startsWith('lifexDiscoveryReflection:'))n++;}
+ return n;
+}
+document.getElementById('saveReflection').addEventListener('click',()=>{
+ const text=reflection.value.trim();
+ if(!text){reflection.focus();return;}
+ localStorage.setItem(reflectionKey,text);
+ localStorage.removeItem('lifexDiscoveryReflection');
+ window.staronAnalytics?.track('tutorial_complete',{source:'school_discovery',question_index:todayIndex+1,record_days:countReflectionDays()});
+ const note=document.getElementById('savedNote');
+ note.textContent='✦ 이 기기에 기록했어요. ('+countReflectionDays()+'일째 기록)';
+ note.style.display='block';setTimeout(()=>note.style.display='none',3200);
+ emailPanel.classList.add('show');
+});
+// MailerLite 연결 지점: 계정·폼 정보가 확정되면 아래 action에
+// MailerLite 폼 제출 URL을 넣는 것만으로 연결된다. 비어 있는 동안은
+// 가짜 제출을 하지 않고 준비 중이라고 정직하게 안내한다.
+const MAILERLITE_FORM={action:'',emailField:'fields[email]'};
+document.getElementById('discoveryEmailForm').addEventListener('submit',async e=>{
+ e.preventDefault();
+ const emailInput=document.getElementById('discoveryEmail');
+ const consent=document.getElementById('discoveryEmailConsent');
+ const status=document.getElementById('discoveryEmailStatus');
+ const email=emailInput.value.trim().toLowerCase();
+ window.staronAnalytics?.track('discovery_email_attempt',{source:'school_discovery_email',configured:Boolean(MAILERLITE_FORM.action)});
+ if(!email||!emailInput.checkValidity()){status.textContent='올바른 이메일 주소를 입력해 주세요.';return;}
+ if(!consent.checked){status.textContent='이메일 수집 동의가 필요합니다.';return;}
+ if(!MAILERLITE_FORM.action){status.textContent='메일 신청은 아직 준비 중입니다. 열리면 이 자리에서 바로 신청할 수 있어요.';return;}
+ const submitBtn=document.getElementById('discoveryEmailSubmit');
+ submitBtn.disabled=true;submitBtn.textContent='신청 중…';status.textContent='';
+ try{
+  const body=new FormData();body.append(MAILERLITE_FORM.emailField,email);body.append('ml-submit','1');
+  await fetch(MAILERLITE_FORM.action,{method:'POST',mode:'no-cors',body});
+  status.textContent='신청을 보냈어요. 확인 메일이 도착하면 구독이 완료됩니다.';
+  window.staronAnalytics?.track('generate_lead',{source:'school_discovery_email'});
+  emailInput.value='';consent.checked=false;
+ }catch(err){status.textContent='지금은 신청할 수 없어요. 잠시 후 다시 시도해 주세요.';}
+ finally{submitBtn.disabled=false;submitBtn.textContent='내일 질문 받기';}
+});
 const newsletterForm=document.getElementById('newsletterForm');
 const newsletterEmail=document.getElementById('newsletterEmail');
 const newsletterStatus=document.getElementById('newsletterStatus');
