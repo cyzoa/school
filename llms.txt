@@ -17,6 +17,9 @@
 4. Submit and publish (contest, book, YouTube) — in preparation.
 5. Repeat in a month and compare trajectories — in preparation.
 
+## Voice
+- Every lesson and the home hero/course sections have a Listen button using the browser built-in voice (EN/KO), with pause and stop. No account needed.
+
 ## Free on this page
 - Discovery Card: 28 reflection questions, one suggested each day, pick or skip freely. Records stay on the visitor's device only. Email signup for questions is open (MailerLite, double opt-in).
 
