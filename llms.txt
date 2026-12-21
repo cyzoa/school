@@ -17,6 +17,9 @@
 4. Submit and publish (contest, book, YouTube) — in preparation.
 5. Repeat in a month and compare trajectories — in preparation.
 
+## Voice
+- Every lesson and the home hero/course sections have a Listen button using the browser built-in voice (EN/KO), with pause and stop. No account needed.
+
 ## Free on this page
 - Discovery Card: 28 reflection questions, one suggested each day, pick or skip freely. Records stay on the visitor's device only. Email signup for questions is open (MailerLite, double opt-in).
 
@@ -30,3 +33,31 @@
 - Privacy: https://school.staron.life/privacy
 - Terms: https://school.staron.life/terms
 - Refunds: https://school.staron.life/refunds
+
+## Languages
+- English (default), Korean, Japanese, Chinese: use the EN/KO/JA/ZH toggle or ?lang=ko, ?lang=ja, ?lang=zh on any page.
+- Japanese and Chinese copy is a machine-translation draft, not yet native-reviewed. Chinese pages carry noindex until reviewed.
+
+## 한국어
+> LifeX School은 STARON의 배우고 해보는 학교입니다. X Course는 COMMON, DISCOVERY, CREATE, BUILD 네 블록이며, 실전 순환은 질문하기(X 카드)에서 시작합니다. "건너뛰어도 되고, 빨리 달려도 되고, 천천히 가도 됩니다. 선택은 당신 것입니다."
+- COMMON (무료): 『Discovery』 요약 레슨 6개 — https://school.staron.life/common?lang=ko
+- DISCOVERY ($49 · 69,000원): 『THE QUESTION』 질문하기 연습, 레슨 1 미리보기 — https://school.staron.life/discovery?lang=ko
+- CREATE ($49 · 69,000원): 『My Only Friend』 상상하기 연습, 레슨 1 미리보기 — https://school.staron.life/create?lang=ko
+- BUILD ($59 · 79,000원): 실전 순환 실현하기, 레슨 1 미리보기 — https://school.staron.life/build?lang=ko
+- 묶음 $119 · 159,000원. 구매는 아직 열리지 않았습니다.
+
+## 日本語
+> LifeX SchoolはSTARONの、学びと実践の学校です。X CourseはCOMMON、DISCOVERY、CREATE、BUILDの四つのブロックで、実践ループは質問する（Xカード）から始まります。「飛ばしても、速く進んでも、ゆっくりでも。選ぶのはあなたです。」
+- COMMON（無料）：『Discovery』要約レッスン6つ — https://school.staron.life/common?lang=ja
+- DISCOVERY（$49）：『THE QUESTION』質問する練習、レッスン1プレビュー — https://school.staron.life/discovery?lang=ja
+- CREATE（$49）：『My Only Friend』想像する練習、レッスン1プレビュー — https://school.staron.life/create?lang=ja
+- BUILD（$59）：実践ループの実現、レッスン1プレビュー — https://school.staron.life/build?lang=ja
+- まとめ $119。購入はまだ開いていません。日本語は機械翻訳の草案で、ネイティブ確認前です。
+
+## 中文
+> LifeX School是STARON的学习与实践学校。X Course有COMMON、DISCOVERY、CREATE、BUILD四个区块，实践循环从提问（X卡）开始。“可以跳过，可以快跑，也可以慢慢来。选择在你。”
+- COMMON（免费）：《Discovery》概要六节课 — https://school.staron.life/common?lang=zh
+- DISCOVERY（$49）：《THE QUESTION》提问练习，第1课预览 — https://school.staron.life/discovery?lang=zh
+- CREATE（$49）：《My Only Friend》想象练习，第1课预览 — https://school.staron.life/create?lang=zh
+- BUILD（$59）：实现实践循环，第1课预览 — https://school.staron.life/build?lang=zh
+- 打包 $119。购买尚未开放。中文为机器翻译草案，未经母语者审校，页面带noindex。

@@ -1,10 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://school.staron.life/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://school.staron.life/common</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://school.staron.life/discovery</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://school.staron.life/create</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://school.staron.life/build</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://school.staron.life/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://school.staron.life/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://school.staron.life/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://school.staron.life/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://school.staron.life/"/>
+    <lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://school.staron.life/common</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://school.staron.life/common"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://school.staron.life/common?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://school.staron.life/common?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://school.staron.life/common"/>
+    <lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://school.staron.life/discovery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://school.staron.life/discovery"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://school.staron.life/discovery?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://school.staron.life/discovery?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://school.staron.life/discovery"/>
+    <lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://school.staron.life/create</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://school.staron.life/create"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://school.staron.life/create?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://school.staron.life/create?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://school.staron.life/create"/>
+    <lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://school.staron.life/build</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://school.staron.life/build"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://school.staron.life/build?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://school.staron.life/build?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://school.staron.life/build"/>
+    <lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://school.staron.life/privacy</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
   <url><loc>https://school.staron.life/terms</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
   <url><loc>https://school.staron.life/refunds</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
