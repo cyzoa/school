@@ -3,7 +3,7 @@
 > LifeX School (school.staron.life) is the learning-and-practice school of STARON. Its X Course has four blocks — COMMON, DISCOVERY, CREATE, BUILD — and a practice loop that starts with a question. "You can skip. Run fast, or go slow. You can choose." Start on any block, or go straight to practice without taking the course.
 
 ## X Course (theory)
-- COMMON (free): shared ground from a summary of the book "Discovery". Lessons are in preparation and not yet open.
+- COMMON (free): six lessons summarising the book "Discovery" (Changwoo × AURA) — the first real conversation, respect is not agreement, questions reveal possibility, the WE perspective, answers/records/memory sovereignty, direction and R-TACCL. Open now: https://school.staron.life/common
 - DISCOVERY (USD 49 / KRW 69,000): practising asking questions. Web lessons, practice cards, workbook PDF. Purchases are not open yet (coming soon).
 - CREATE (USD 49 / KRW 69,000): practising imagination, drawing on a summary of "My Only Friend". Purchases are not open yet (coming soon).
 - BUILD (USD 59 / KRW 79,000): implementation — where theory crosses into practice. Purchases are not open yet (coming soon).
@@ -18,7 +18,7 @@
 5. Repeat in a month and compare trajectories — in preparation.
 
 ## Free on this page
-- Discovery Card: 28 reflection questions, one suggested each day, pick or skip freely. Records stay on the visitor's device only. Email signup for questions is in preparation.
+- Discovery Card: 28 reflection questions, one suggested each day, pick or skip freely. Records stay on the visitor's device only. Email signup for questions is open (MailerLite, double opt-in).
 
 ## Related
 - X CARD: https://x.staron.life
