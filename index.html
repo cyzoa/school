@@ -913,10 +913,8 @@ document.getElementById('saveReflection').addEventListener('click',()=>{
 });
 // MailerLite 연결 지점 (계정 2878633, 폼 207349019294304145,
 // data-form="06jlau", 그룹 LifeX Discovery Card, double opt-in).
-// 발신 도메인 인증 전에는 폼 Enable이 불가능하므로 enabled를 꺼 둔다.
-// 인증·Enable 완료 후 enabled만 true로 바꾸면 연결된다. 꺼진 동안은
-// 가짜 제출을 하지 않고 준비 중이라고 정직하게 안내한다.
-const MAILERLITE_FORM={enabled:false,action:'https://assets.mailerlite.com/jsonp/2878633/forms/207349019294304145/subscribe',emailField:'fields[email]',dataForm:'06jlau'};
+// 발신 도메인 인증 완료, 폼 Enable 확인(2026-12-21) 후 enabled를 켰다.
+const MAILERLITE_FORM={enabled:true,action:'https://assets.mailerlite.com/jsonp/2878633/forms/207349019294304145/subscribe',emailField:'fields[email]',dataForm:'06jlau'};
 if(!MAILERLITE_FORM.enabled){document.getElementById('discoveryEmailStatus').textContent='메일 신청은 아직 준비 중입니다. 열리면 이 자리에서 바로 신청할 수 있어요.';document.getElementById('discoveryEmail').disabled=true;document.getElementById('discoveryEmailConsent').disabled=true;const b=document.getElementById('discoveryEmailSubmit');b.disabled=true;b.textContent='준비 중';}
 document.getElementById('discoveryEmailForm').addEventListener('submit',async e=>{
  e.preventDefault();
