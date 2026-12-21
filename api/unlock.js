@@ -12,7 +12,8 @@
  *   POLAR_BENEFIT_BUILD          license-key benefit id on BUILD product
  *   POLAR_BENEFIT_BUNDLE         license-key benefit id on bundle product
  *   LESSONS_CONTENT_URL          private URL of lessons-content.json
- *   LESSONS_CONTENT_TOKEN        bearer token for that URL (optional)
+ *   LESSONS_CONTENT_TOKEN        bearer token for that URL (optional;
+ *                                LESSON_CONTENT_TOKEN is also accepted)
  *
  * Until these are set the endpoint answers 503 (fail-closed) and the page
  * honestly shows purchases as opening soon.
@@ -71,8 +72,9 @@ module.exports = async (req, res) => {
 
   try {
     const headers = {};
-    if (process.env.LESSONS_CONTENT_TOKEN) {
-      headers.Authorization = 'Bearer ' + process.env.LESSONS_CONTENT_TOKEN;
+    const contentToken = process.env.LESSONS_CONTENT_TOKEN || process.env.LESSON_CONTENT_TOKEN;
+    if (contentToken) {
+      headers.Authorization = 'Bearer ' + contentToken;
     }
     const contentRes = await fetch(contentUrl, { headers });
     if (!contentRes.ok) throw new Error('content fetch failed');
