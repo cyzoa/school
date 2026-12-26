@@ -1,52 +1,56 @@
-/* LifeX School X ID (pilot) — same pattern as PRIME-X.
-   Header button -> STAY gateway stay.staron.life/xid?site=school&lang=<lang>&return=<this page>.
-   STAY is the account of record; School keeps no account DB.
-   Connected state is a local display flag only (set when STAY returns
-   with ?xid=connected); it is not proof of a STAY session.
-   Memory proposal design (not wired): a finished lesson / discovery may
-   later be proposed to STAY as a memory candidate for the user to
-   approve there. No automatic sending exists yet, so nothing here
-   claims it. Copy-paste into STAY remains the honest path today. */
+// X ID button + token capture for LifeX School.
+// Usage (unchanged on all 5 pages): <script src="/assets/xid.js" defer></script>
+// The existing tags carry no data-xid-site, so the site defaults to
+// "school"; the attribute still overrides if a page ever sets it.
+// Captures #xid_token from the STAY return, strips it from the URL
+// immediately, exchanges it once at /api/xid/session, then renders
+// connected state from the server session (never a local flag; the old
+// localStorage display flag is gone).
 (function () {
-  var LABELS = {
-    en: ['Start with X ID', 'X ID connected'],
-    ko: ['X ID로 시작', 'X ID 연결됨'],
-    ja: ['X IDで始める', 'X ID接続済み'],
-    zh: ['用 X ID 开始', 'X ID 已连接']
-  };
-  function lang() {
-    var q = new URLSearchParams(location.search).get('lang');
-    if (LABELS[q]) return q;
-    var h = (document.documentElement.lang || 'en').slice(0, 2);
-    return LABELS[h] ? h : 'en';
-  }
-  var params = new URLSearchParams(location.search);
-  if (params.get('xid') === 'connected' || params.get('connected') === '1') {
-    try { localStorage.setItem('school_xid_connected', '1'); } catch (e) {}
-    params.delete('xid'); params.delete('connected');
-    history.replaceState(null, '', location.pathname + (params.toString() ? '?' + params : ''));
-  }
-  var connected = false;
-  try { connected = localStorage.getItem('school_xid_connected') === '1'; } catch (e) {}
-  function render() {
-    var host = document.querySelector('.nav-right');
-    if (!host || document.getElementById('xidBtn')) return;
-    var l = lang();
+  var script = document.currentScript;
+  var site = (script && script.getAttribute("data-xid-site")) || "school";
+  var q = new URLSearchParams(location.search).get("lang");
+  var lang = ["en", "ko", "ja", "zh"].indexOf(q) >= 0
+    ? q
+    : (document.documentElement.lang || "en").slice(0, 2);
+  var label = { ko: ["X ID로 시작", "X ID 연결됨", "연결 해제"], ja: ["X IDで始める", "X ID接続済み", "接続解除"], zh: ["用 X ID 开始", "X ID 已连接", "断开连接"] }[lang]
+    || ["Start with X ID", "X ID connected", "Disconnect"];
+  var btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "xid-button";
+  btn.id = "xidBtn";
+  btn.textContent = label[0];
+  // Same pill look the previous header button had; no stylesheet defines
+  // .xid-button on School, so the style rides inline as before.
+  btn.style.cssText = "display:inline-flex;align-items:center;gap:6px;padding:10px 16px;min-height:42px;border-radius:999px;font-size:14px;font-weight:800;cursor:pointer;border:1.5px solid #22382c;background:#fffdf7;color:#22382c";
+  var host = document.querySelector(".nav-right") || document.body;
+  if (host.firstChild) host.insertBefore(btn, host.firstChild);
+  else host.appendChild(btn);
+
+  function signInUrl() {
     var ret = location.origin + location.pathname;
-    var a = document.createElement('a');
-    a.id = 'xidBtn';
-    a.href = 'https://stay.staron.life/xid?site=school&lang=' + l + '&return=' + encodeURIComponent(ret);
-    a.textContent = LABELS[l][connected ? 1 : 0];
-    a.setAttribute('aria-label', a.textContent);
-    a.style.cssText = 'display:inline-flex;align-items:center;gap:6px;padding:10px 16px;min-height:42px;border-radius:999px;font-size:14px;font-weight:800;text-decoration:none;border:1.5px solid #22382c;' +
-      (connected ? 'background:#22382c;color:#f7f3ea' : 'background:#fffdf7;color:#22382c');
-    if (connected) {
-      var dot = document.createElement('span');
-      dot.style.cssText = 'width:8px;height:8px;border-radius:50%;background:#7bc47f;display:inline-block';
-      a.prepend(dot);
-    }
-    host.prepend(a);
+    var l = lang === "ko" ? "ko" : "en";
+    return "https://stay.staron.life/xid?site=" + encodeURIComponent(site)
+      + "&lang=" + l + "&return=" + encodeURIComponent(ret);
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', render);
-  else render();
+  function render(connected) {
+    btn.textContent = connected ? label[1] + " · " + label[2] : label[0];
+    btn.setAttribute("aria-label", btn.textContent);
+    btn.style.background = connected ? "#22382c" : "#fffdf7";
+    btn.style.color = connected ? "#f7f3ea" : "#22382c";
+    btn.onclick = connected
+      ? function () { fetch("/api/xid/session", { method: "DELETE" }).then(function () { render(false); }); }
+      : function () { location.assign(signInUrl()); };
+  }
+  var hash = new URLSearchParams(location.hash.slice(1));
+  var token = hash.get("xid_token");
+  if (token) {
+    history.replaceState(null, "", location.pathname + location.search);
+    fetch("/api/xid/session", {
+      method: "POST", headers: { "content-type": "application/json" },
+      body: JSON.stringify({ token: token }),
+    }).then(function (r) { render(r.ok); }).catch(function () { render(false); });
+  } else {
+    fetch("/api/xid/session").then(function (r) { render(r.ok); }).catch(function () { render(false); });
+  }
 })();
