@@ -59,6 +59,12 @@
   section{padding:80px 0}
   a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid rgba(201,111,74,.55);outline-offset:3px;border-radius:8px}
 
+  .award-badges{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 20px;padding:10px 16px}
+  .award-badges img{height:50px;width:auto;display:block}
+  .award-badges .aicu-badge{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:8px 16px;border:1.5px solid var(--gold);border-radius:999px;background:#fffdf7;color:var(--ink);font-size:14px;font-weight:800;line-height:1.3;text-decoration:none;text-align:center}
+  .award-badges .aicu-badge:hover{filter:brightness(.97)}
+  .award-badges-top{border-bottom:1px solid var(--line);background:#fffdf7}
+  footer .award-badges{padding:0 0 18px}
   header{
     position:sticky;top:0;z-index:50;
     backdrop-filter:blur(12px);
@@ -357,6 +363,11 @@
 </head>
 <body>
 
+<div class="award-badges award-badges-top" aria-label="Awards and programs">
+  <img src="/assets/nvidia-inception-program-badge-rgb-for-screen.svg" alt="NVIDIA Inception Program member" height="50">
+  <a class="aicu-badge" href="https://mail.aicu.ai/i/weekly-aicu-en-261124" target="_blank" rel="noopener"><span aria-hidden="true">🏆</span> AICU Award 2026 Winner — SERVICE</a>
+</div>
+
 <header>
   <div class="wrap nav">
     <a class="brand" href="#top" aria-label="School">
@@ -604,6 +615,10 @@
 
   <footer>
     <div class="wrap">
+<div class="award-badges" aria-label="Awards and programs">
+  <img src="/assets/nvidia-inception-program-badge-rgb-for-screen.svg" alt="NVIDIA Inception Program member" height="50">
+  <a class="aicu-badge" href="https://mail.aicu.ai/i/weekly-aicu-en-261124" target="_blank" rel="noopener"><span aria-hidden="true">🏆</span> AICU Award 2026 Winner — SERVICE</a>
+</div>
       <span data-i18n="footerText">SCHOOL · Learn, then try</span> &nbsp;·&nbsp;
       <a href="#faq">FAQ</a> · <a href="/privacy" data-i18n="legalPrivacy">Privacy</a> · <a href="/terms" data-i18n="legalTerms">Terms</a> · <a href="/refunds" data-i18n="legalRefunds">Refunds</a> · <a href="https://x.staron.life" target="_blank" rel="noopener">X Card</a>
     </div>
